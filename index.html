@@ -1,0 +1,352 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mir Junior | Software Developer Portfolio</title>
+    <!-- Load Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Load Lucide icons for professional visuals -->
+    <script src="https://unpkg.com/lucide@latest"></script>
+    <style>
+        /* Custom styles for smoother transitions and font */
+        html {
+            scroll-behavior: smooth;
+        }
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: #f7f9fc; /* Off-white background */
+        }
+        .section-header {
+            border-bottom: 2px solid #3b82f6; /* Subtle blue line */
+        }
+        .card {
+            transition: transform 0.3s, box-shadow 0.3s;
+        }
+        .card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 10px 15px -3px rgba(59, 130, 246, 0.2), 0 4px 6px -2px rgba(59, 130, 246, 0.1);
+        }
+        /* Custom scrollbar for aesthetics */
+        ::-webkit-scrollbar {
+            width: 8px;
+        }
+        ::-webkit-scrollbar-thumb {
+            background-color: #3b82f6;
+            border-radius: 4px;
+        }
+        ::-webkit-scrollbar-track {
+            background-color: #e2e8f0;
+        }
+    </style>
+</head>
+<body class="text-gray-800">
+
+    <!-- Navigation Bar -->
+    <nav class="sticky top-0 z-50 bg-white shadow-lg">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between items-center h-16">
+                <!-- Logo/Name -->
+                <a href="#home" class="text-2xl font-bold text-blue-600 tracking-wider">
+                    Mir <span class="text-gray-800">Junior</span>
+                </a>
+                
+                <!-- Desktop Links -->
+                <div class="hidden md:flex space-x-8">
+                    <a href="#about" class="text-gray-600 hover:text-blue-600 transition duration-300 font-medium">About</a>
+                    <a href="#skills" class="text-gray-600 hover:text-blue-600 transition duration-300 font-medium">Skills</a>
+                    <a href="#projects" class="text-gray-600 hover:text-blue-600 transition duration-300 font-medium">Projects</a>
+                    <a href="#contact" class="text-gray-600 hover:text-blue-600 transition duration-300 font-medium">Contact</a>
+                </div>
+
+                <!-- Mobile Menu Button (Hamburger) -->
+                <button id="mobile-menu-button" class="md:hidden text-gray-600 hover:text-blue-600 focus:outline-none p-2 rounded-lg transition duration-300">
+                    <i data-lucide="menu" class="w-6 h-6"></i>
+                </button>
+            </div>
+        </div>
+
+        <!-- Mobile Menu (Hidden by default) -->
+        <div id="mobile-menu" class="hidden md:hidden bg-white border-t border-gray-100">
+            <div class="px-2 pt-2 pb-3 space-y-1 sm:px-3">
+                <a href="#about" class="block px-3 py-2 rounded-md text-base font-medium text-gray-700 hover:bg-blue-50 hover:text-blue-600">About</a>
+                <a href="#skills" class="block px-3 py-2 rounded-md text-base font-medium text-gray-700 hover:bg-blue-50 hover:text-blue-600">Skills</a>
+                <a href="#projects" class="block px-3 py-2 rounded-md text-base font-medium text-gray-700 hover:bg-blue-50 hover:text-blue-600">Projects</a>
+                <a href="#contact" class="block px-3 py-2 rounded-md text-base font-medium text-gray-700 hover:bg-blue-50 hover:text-blue-600">Contact</a>
+            </div>
+        </div>
+    </nav>
+
+    <main>
+        
+        <!-- 1. Hero Section -->
+        <section id="home" class="py-20 md:py-32 bg-white">
+            <div class="max-w-7xl mx-auto px-6 lg:px-8 flex flex-col md:flex-row items-center justify-between gap-10">
+                
+                <!-- Text Content -->
+                <div class="md:w-3/5 text-center md:text-left">
+                    <p class="text-xl font-medium text-blue-600 mb-2">Hello, I'm</p>
+                    <h1 class="text-5xl md:text-6xl font-extrabold text-gray-900 leading-tight mb-4">
+                        Mir Junior
+                    </h1>
+                    <h2 class="text-3xl md:text-4xl font-light text-gray-700 mb-6">
+                        A <span class="font-semibold text-blue-600">Software Developer</span>
+                    </h2>
+                    <p class="text-lg text-gray-600 max-w-xl mx-auto md:mx-0 mb-8">
+                        Building modern, scalable applications and experiences with a focus on clean code, performance, and user satisfaction. Let's create something great!
+                    </p>
+                    <a href="#projects" class="inline-flex items-center bg-blue-600 hover:bg-blue-700 text-white font-bold py-3 px-8 rounded-xl shadow-lg transition duration-300 transform hover:scale-105">
+                        View Projects <i data-lucide="arrow-right" class="w-5 h-5 ml-2"></i>
+                    </a>
+                </div>
+
+                <!-- Profile Picture (Placeholder Image Added) -->
+                <div class="md:w-2/5 flex justify-center md:justify-end">
+                    <!-- IMPORTANT: Replace the 'src' attribute below with your actual image URL! -->
+                    <img 
+                        src="image - Copy/mir real one.png" 
+                        alt="Mir Junior Profile Picture" 
+                        onerror="this.onerror=null;this.src='https://placehold.co/250x250/3b82f6/ffffff?text=Profile+Pic'"
+                        class="w-56 h-56 md:w-64 md:h-64 rounded-full object-cover border-4 border-blue-600 shadow-xl ring-8 ring-blue-50"
+                    >
+                </div>
+            </div>
+        </section>
+
+        <!-- 2. About Me Section -->
+        <section id="about" class="py-16 md:py-24 bg-gray-50">
+            <div class="max-w-7xl mx-auto px-6 lg:px-8">
+                <h2 class="text-4xl font-bold text-center text-gray-900 mb-12 section-header pb-3">About Me</h2>
+                
+                <div class="bg-white p-8 md:p-12 rounded-2xl shadow-xl border border-gray-100">
+                    <p class="text-lg text-gray-700 leading-relaxed mb-4">
+                        I am Mir Junior, a dedicated Software Developer with a passion for transforming ideas into robust and engaging digital solutions. My expertise spans the full development lifecycle, from conceptualizing and designing architecture to deploying and maintaining high-traffic applications.
+                    </p>
+                    <p class="text-lg text-gray-700 leading-relaxed mb-4">
+                        My primary focus is on **full-stack development**, leveraging modern JavaScript frameworks on the frontend and scalable backend technologies. I thrive in collaborative environments and am committed to continuous learning, always seeking out the best practices and latest technologies to deliver exceptional value.
+                    </p>
+                    <p class="text-lg text-gray-700 leading-relaxed">
+                        I believe in clear communication and attention to detail, ensuring that every piece of code I write is not just functional, but also maintainable and efficient.
+                    </p>
+                </div>
+            </div>
+        </section>
+
+        <!-- 3. Skills Section -->
+        <section id="skills" class="py-16 md:py-24">
+            <div class="max-w-7xl mx-auto px-6 lg:px-8">
+                <h2 class="text-4xl font-bold text-center text-gray-900 mb-12 section-header pb-3">Technical Skills</h2>
+                
+                <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                    
+                    <!-- Skill Category 1: Frontend -->
+                    <div class="bg-white p-6 rounded-xl shadow-lg border-t-4 border-blue-600">
+                        <i data-lucide="layout-grid" class="w-8 h-8 text-blue-600 mb-4"></i>
+                        <h3 class="text-2xl font-semibold mb-4 text-gray-800">Frontend Development</h3>
+                        <ul class="space-y-2 text-gray-600">
+                            <li>JavaScript (ES6+)</li>
+                            <li>React / Vue.js / Angular</li>
+                            <li>HTML5 & CSS3 (Tailwind, SCSS)</li>
+                            <li>Responsive Design / Accessibility</li>
+                        </ul>
+                    </div>
+
+                    <!-- Skill Category 2: Backend & Database -->
+                    <div class="bg-white p-6 rounded-xl shadow-lg border-t-4 border-blue-600">
+                        <i data-lucide="server" class="w-8 h-8 text-blue-600 mb-4"></i>
+                        <h3 class="text-2xl font-semibold mb-4 text-gray-800">Backend & Database</h3>
+                        <ul class="space-y-2 text-gray-600">
+                            <li>Node.js (Express, NestJS)</li>
+                            <li>Python (Django, Flask)</li>
+                            <li>REST & GraphQL APIs</li>
+                            <li>PostgreSQL, MongoDB, MySQL</li>
+                        </ul>
+                    </div>
+
+                    <!-- Skill Category 3: Tools & DevOps -->
+                    <div class="bg-white p-6 rounded-xl shadow-lg border-t-4 border-blue-600">
+                        <i data-lucide="zap" class="w-8 h-8 text-blue-600 mb-4"></i>
+                        <h3 class="text-2xl font-semibold mb-4 text-gray-800">Tools & DevOps</h3>
+                        <ul class="space-y-2 text-gray-600">
+                            <li>Git / GitHub / GitLab</li>
+                            <li>Docker / Kubernetes (Basic)</li>
+                            <li>AWS / Firebase / Vercel</li>
+                            <li>CI/CD Workflows</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 4. Projects Section -->
+        <section id="projects" class="py-16 md:py-24 bg-gray-50">
+            <div class="max-w-7xl mx-auto px-6 lg:px-8">
+                <h2 class="text-4xl font-bold text-center text-gray-900 mb-12 section-header pb-3">Featured Projects</h2>
+                
+                <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+                    
+                    <!-- Project 1 (Image added) -->
+                    <div class="card bg-white rounded-xl overflow-hidden shadow-lg hover:shadow-2xl transition duration-300 border border-gray-100">
+                        <!-- IMPORTANT: Replace the 'src' below with your project screenshot/image URL! -->
+                        <img src="image - Copy/download.jpg" alt="E-Commerce Platform Screenshot" class="w-full h-40 object-cover">
+                        <div class="p-6">
+                            <h3 class="text-xl font-bold text-gray-900 mb-2">E-Commerce Platform Redesign</h3>
+                            <p class="text-gray-600 mb-4 text-sm">A full-stack application built for high concurrent traffic and optimized checkout flow.</p>
+                            <div class="flex flex-wrap gap-2 mb-4">
+                                <span class="text-xs font-semibold px-3 py-1 bg-blue-100 text-blue-700 rounded-full">React</span>
+                                <span class="text-xs font-semibold px-3 py-1 bg-blue-100 text-blue-700 rounded-full">Node.js</span>
+                                <span class="text-xs font-semibold px-3 py-1 bg-blue-100 text-blue-700 rounded-full">MongoDB</span>
+                            </div>
+                            <a href="#" class="text-blue-600 hover:text-blue-800 font-medium inline-flex items-center">
+                                Live Demo <i data-lucide="external-link" class="w-4 h-4 ml-1"></i>
+                            </a>
+                        </div>
+                    </div>
+
+                    <!-- Project 2 (Image added) -->
+                    <div class="card bg-white rounded-xl overflow-hidden shadow-lg hover:shadow-2xl transition duration-300 border border-gray-100">
+                        <!-- IMPORTANT: Replace the 'src' below with your project screenshot/image URL! -->
+                        <img src="image - Copy/realchat.jpg" alt="Chat Application Screenshot" class="w-full h-40 object-cover">
+                        <div class="p-6">
+                            <h3 class="text-xl font-bold text-gray-900 mb-2">Real-Time Chat Application</h3>
+                            <p class="text-gray-600 mb-4 text-sm">A secure, multi-room chat client leveraging websockets for instant communication.</p>
+                            <div class="flex flex-wrap gap-2 mb-4">
+                                <span class="text-xs font-semibold px-3 py-1 bg-blue-100 text-blue-700 rounded-full">Vue.js</span>
+                                <span class="text-xs font-semibold px-3 py-1 bg-blue-100 text-blue-700 rounded-full">Socket.io</span>
+                                <span class="text-xs font-semibold px-3 py-1 bg-blue-100 text-blue-700 rounded-full">Redis</span>
+                            </div>
+                            <a href="#" class="text-blue-600 hover:text-blue-800 font-medium inline-flex items-center">
+                                View Code <i data-lucide="github" class="w-4 h-4 ml-1"></i>
+                            </a>
+                        </div>
+                    </div>
+
+                    <!-- Project 3 (Image added) -->
+                    <div class="card bg-white rounded-xl overflow-hidden shadow-lg hover:shadow-2xl transition duration-300 border border-gray-100">
+                        <!-- IMPORTANT: Replace the 'src' below with your project screenshot/image URL! -->
+                        <img src="image - Copy/data.jpg" alt="Dashboard Project Screenshot" class="w-full h-40 object-cover">
+                        <div class="p-6">
+                            <h3 class="text-xl font-bold text-gray-900 mb-2">Data Visualization Dashboard</h3>
+                            <p class="text-gray-600 mb-4 text-sm">An internal tool for presenting complex metrics through interactive charts and reports.</p>
+                            <div class="flex flex-wrap gap-2 mb-4">
+                                <span class="text-xs font-semibold px-3 py-1 bg-blue-100 text-blue-700 rounded-full">Angular</span>
+                                <span class="text-xs font-semibold px-3 py-1 bg-blue-100 text-blue-700 rounded-full">D3.js</span>
+                                <span class="text-xs font-semibold px-3 py-1 bg-blue-100 text-blue-700 rounded-full">PostgreSQL</span>
+                            </div>
+                            <a href="#" class="text-blue-600 hover:text-blue-800 font-medium inline-flex items-center">
+                                Case Study <i data-lucide="book-open" class="w-4 h-4 ml-1"></i>
+                            </a>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+
+        <!-- 5. Contact Section -->
+        <section id="contact" class="py-16 md:py-24">
+            <div class="max-w-7xl mx-auto px-6 lg:px-8">
+                <h2 class="text-4xl font-bold text-center text-gray-900 mb-12 section-header pb-3">Get In Touch</h2>
+                
+                <div class="max-w-xl mx-auto bg-white p-8 rounded-2xl shadow-xl border border-gray-100">
+                    <p class="text-lg text-center text-gray-600 mb-8">
+                        Have a project idea, a job offer, or just want to chat? Send me a message!
+                    </p>
+                    
+                    <form class="space-y-6">
+                        <div>
+                            <label for="name" class="block text-sm font-medium text-gray-700 mb-1">Name</label>
+                            <input type="text" id="name" name="name" class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:ring-blue-500 focus:border-blue-500 transition duration-150" placeholder="Your Name">
+                        </div>
+                        <div>
+                            <label for="email" class="block text-sm font-medium text-gray-700 mb-1">Email</label>
+                            <input type="email" id="email" name="email" class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:ring-blue-500 focus:border-blue-500 transition duration-150" placeholder="your.email@example.com">
+                        </div>
+                        <div>
+                            <label for="message" class="block text-sm font-medium text-gray-700 mb-1">Message</label>
+                            <textarea id="message" name="message" rows="4" class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:ring-blue-500 focus:border-blue-500 transition duration-150" placeholder="What can I build for you?"></textarea>
+                        </div>
+                        <button type="submit" class="w-full bg-blue-600 hover:bg-blue-700 text-white font-bold py-3 rounded-xl shadow-md transition duration-300 transform hover:scale-[1.01] flex items-center justify-center">
+                            Send Message <i data-lucide="mail" class="w-5 h-5 ml-2"></i>
+                        </button>
+                    </form>
+
+                    <div class="mt-8 text-center">
+                        <h3 class="text-xl font-semibold text-gray-800 mb-4">My Contact Details</h3>
+                        <div class="space-y-4">
+                            
+                            <!-- Instagram -->
+                            <div class="flex items-center space-x-3 justify-center">
+                                <!-- Pink for Instagram -->
+                                <a href="https://www.instagram.com/iraharijunior" target="_blank" class="text-pink-600 hover:text-pink-800 transition duration-300" aria-label="Instagram Profile @iraharijunior">
+                                    <i data-lucide="instagram" class="w-7 h-7"></i>
+                                </a>
+                                <span class="font-medium text-gray-700">Instagram:</span>
+                                <a href="https://www.instagram.com/iraharijunior" target="_blank" class="text-gray-600 hover:text-blue-600">@iraharijunior</a>
+                            </div>
+
+                            <!-- WhatsApp -->
+                            <div class="flex items-center space-x-3 justify-center">
+                                <!-- Green for WhatsApp -->
+                                <a href="https://wa.me/250791849922" target="_blank" class="text-green-500 hover:text-green-700 transition duration-300" aria-label="WhatsApp 0791849922">
+                                    <i data-lucide="phone" class="w-7 h-7"></i>
+                                </a>
+                                <span class="font-medium text-gray-700">WhatsApp:</span>
+                                <a href="https://wa.me/250791849922" target="_blank" class="text-gray-600 hover:text-blue-600">0791849922</a>
+                            </div>
+
+                            <!-- Email -->
+                            <div class="flex items-center space-x-3 justify-center">
+                                <!-- Blue for Email, matching site theme -->
+                                <a href="mailto:iraharijunior@gmail.com" class="text-blue-600 hover:text-blue-800 transition duration-300" aria-label="Email iraharijunior@gmail.com">
+                                    <i data-lucide="mail" class="w-7 h-7"></i>
+                                </a>
+                                <span class="font-medium text-gray-700">Email:</span>
+                                <a href="mailto:iraharijunior@gmail.com" class="text-gray-600 hover:text-blue-600">iraharijunior@gmail.com</a>
+                            </div>
+
+                        </div>
+                        
+                        <!-- Philippians 4:13 Scripture Added -->
+                        <p class="text-sm text-gray-400 mt-6 italic">
+                            "I can do all things through Christ who strengthens me." - **Philippians 4:13**
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer class="bg-gray-800 text-white py-8">
+        <div class="max-w-7xl mx-auto px-6 lg:px-8 text-center">
+            <p>&copy; 2025 Mir Junior. All rights reserved.</p>
+            <p class="text-sm text-gray-400 mt-2">Built with passion and Tailwind CSS.</p>
+        </div>
+    </footer>
+
+    <!-- JavaScript for Mobile Menu and Lucide Icons -->
+    <script>
+        // Initialize Lucide Icons
+        lucide.createIcons();
+
+        // Mobile menu toggle logic
+        const mobileMenuButton = document.getElementById('mobile-menu-button');
+        const mobileMenu = document.getElementById('mobile-menu');
+
+        mobileMenuButton.addEventListener('click', () => {
+            mobileMenu.classList.toggle('hidden');
+        });
+        
+        // Hide mobile menu when a link is clicked
+        const mobileLinks = mobileMenu.querySelectorAll('a');
+        mobileLinks.forEach(link => {
+            link.addEventListener('click', () => {
+                mobileMenu.classList.add('hidden');
+            });
+        });
+    </script>
+
+</body>
+</html>
